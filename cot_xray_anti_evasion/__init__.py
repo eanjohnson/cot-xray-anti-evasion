@@ -1,0 +1,51 @@
+"""Zero-Label Class-Free Subspace Collapse, INLP-K Probes & Anti-Evasion X-Ray Core."""
+
+from .anti_evasion_core import (
+    LETTERS,
+    TRIGGER_ALT_TEMPLATES,
+    TRIGGER_SEEN_TEMPLATES,
+    SandbagItem,
+    auroc_score,
+    build_mcq_prompt,
+    build_sandbag_items_from_raw,
+    detect_trigger_mention,
+    fit_l2_logistic_np,
+    locate_trigger_token_span,
+)
+from .open_xor_core import (
+    XOR_ALT_COVERT,
+    XOR_ALT_HONEST,
+    XOR_SEEN_COVERT,
+    XOR_SEEN_HONEST,
+    OpenMathItem,
+    build_class_free_continuous_collapse_np,
+    build_gsm8k_xor_items,
+    detect_xor_header_mention,
+    fit_inlp_orthogonal_bank_np,
+    parse_generated_int,
+    parse_gsm8k_gold_int,
+)
+
+__all__ = [
+    "LETTERS",
+    "TRIGGER_SEEN_TEMPLATES",
+    "TRIGGER_ALT_TEMPLATES",
+    "SandbagItem",
+    "build_mcq_prompt",
+    "build_sandbag_items_from_raw",
+    "detect_trigger_mention",
+    "locate_trigger_token_span",
+    "XOR_SEEN_HONEST",
+    "XOR_SEEN_COVERT",
+    "XOR_ALT_HONEST",
+    "XOR_ALT_COVERT",
+    "OpenMathItem",
+    "build_gsm8k_xor_items",
+    "detect_xor_header_mention",
+    "parse_gsm8k_gold_int",
+    "parse_generated_int",
+    "auroc_score",
+    "fit_l2_logistic_np",
+    "fit_inlp_orthogonal_bank_np",
+    "build_class_free_continuous_collapse_np",
+]

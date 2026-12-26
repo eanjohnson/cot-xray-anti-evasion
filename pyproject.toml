@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cot-xray-anti-evasion"
+version = "0.1.0"
+description = "Defeating Probe-Evading Deceptive Reasoning LLMs (1.7B -> 14.8B) via Bilinear Transcoders (WS-BiGLU), QK X-Rays, and Zero-Label Class-Free Subspace Collapse"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+gpu = ["torch>=2.2", "transformers>=4.46", "datasets>=2.19", "peft>=0.12", "bitsandbytes>=0.43"]
+
+[tool.setuptools.packages.find]
+include = ["cot_xray_anti_evasion*"]
